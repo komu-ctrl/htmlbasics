@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    padding: 30px;
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 12px;
+    border: 2px solid #ddd;
+    text-align: center;
+}
+th{
+    background: #1f2937;
+    color: #fff;
+}
+tr:hover{
+    background-color: chartreuse;
+}
+h2{
+    color:aqua;
+    text-align: center;
+}
+body{
+    background-image: url(url../marko-blazevic-rMCwWG2kSyU-unsplash.jpg);
+}
